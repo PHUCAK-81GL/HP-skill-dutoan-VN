@@ -42,6 +42,8 @@ Hồ sơ PDF: đọc bằng Read; bản quét không có chữ thì nói rõ là
 - **Số ghi không gióng vào đúng chỗ.** Nhìn đường gióng chạm nét nào rồi mới lấy số.
 - **Hai tờ ghi hai số.** Không lấy trung bình, không tự chọn im lặng. Ghi cả hai số, tờ, và chênh bao nhiêu khối lượng.
 - **Nhãn thống kê ghi sẵn** (SL, L=…m): dùng để đối chiếu, không thay việc đếm và cộng chiều dài.
+- **Đọc theo hình, không theo một layer.** Tường, cột có thể nằm rải ở nhiều layer. Nhìn ảnh để biết có gì, rồi mới lọc layer để lấy số; đếm trên ảnh khác đếm theo layer thì tìm phần thiếu.
+- **Số lẻ kiểu 19,997 m** là dấu hiệu đo trên hình chứ không đọc số ghi. Quay lại tìm kích thước ghi trên bản vẽ; không có thì ghi "đo hình", trạng thái S.
 
 Phần thô: kết cấu và kiến trúc lệch nhau thì tạm lấy kết cấu, trạng thái T, đưa vào danh sách hỏi. Hai tờ kết cấu lệch nhau thì hỏi, chưa bóc phần đó.
 
@@ -52,7 +54,7 @@ Phần thô: kết cấu và kiến trúc lệch nhau thì tạm lấy kết c�
 1. **Danh mục tờ:** số tờ, tên, nội dung, đọc được hay không, số chốt lấy từ tờ đó.
 2. **Lưới trục, kích thước bao, số tầng.**
 3. **Bảng cao độ:** mặt đất tự nhiên, nền, đáy/đỉnh móng, đỉnh giằng, sàn từng tầng, đỉnh mái. Ghi rõ cốt kết cấu hay hoàn thiện.
-4. **Vật liệu:** mác bê tông từng loại, loại thép, gạch, vữa xây, vữa trát. Bản vẽ không ghi thì để "không có trên bản vẽ".
+4. **Vật liệu:** mác bê tông từng loại, loại thép, gạch, vữa xây, vữa trát. Bản vẽ không ghi thì để "không có trên bản vẽ". Cấp đất đào cũng vậy: bản vẽ và khảo sát không ghi thì hỏi anh, không tự chọn cấp.
 5. **Bảng cấu kiện × tờ:** mỗi loại lấy số lượng ở tờ nào, kích thước ở tờ nào, thép ở tờ nào.
 6. **Chỗ lệch, chỗ thiếu:** nội dung | tờ và vị trí | hai giá trị | ảnh hưởng | đề xuất.
 7. **Câu hỏi cho anh**, xếp theo mức ảnh hưởng tới khối lượng.

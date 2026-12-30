@@ -40,7 +40,7 @@ Các quy tắc trong skill (mặc định phần thô, 2 số lẻ, cách đặt
 
 ## Giới hạn
 
-- Mới thử trên 2 hồ sơ mẫu, chưa thử trên công trình thật.
+- Bản 1.0.0 mới thử trên 2 hồ sơ mẫu, chưa thử trên công trình thật. Các luật thêm ở bản 1.1.0 chưa chạy thử.
 - Chưa chạy thử: xuất sang G8, F1, Eta, GXD; công trình cải tạo; hạ tầng; kết cấu thép.
 - Kết quả phải được người có chuyên môn kiểm tra trước khi dùng. Mã định mức, văn bản: cần kiểm tra hiệu lực.
 

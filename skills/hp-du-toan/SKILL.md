@@ -34,6 +34,16 @@ Bản quyền (`<GỐC>\BAN-QUYEN.txt`): không chép, sửa, chia sẻ bộ TDT
 
 Câu nào hồ sơ hoặc lời anh đã trả lời thì không hỏi lại. Chưa có câu 4 vẫn bóc khối lượng được.
 
+Câu 3 quyết định mức làm:
+
+| Mức | Làm gì | Phải nói với anh |
+|---|---|---|
+| Nhanh | Cấu kiện chính, chỗ thiếu dùng số tạm (T) | Phần nào chỉ là ước tính; không dùng để ký hợp đồng |
+| Thường (mặc định) | Đủ trình tự mục 3, kiểm bằng cách tính thứ hai | Dòng T, dòng chưa tính |
+| Chính xác | Thêm: đọc mọi ghi chú, đối chiếu từng tờ, bóc lại độc lập lượt hai | Bảng so hai lượt |
+
+Mức nào cũng giữ hai lần dừng.
+
 ## 3. Trình tự và hai lần dừng
 
 | Bước | Skill | Ra được gì |
@@ -46,7 +56,7 @@ Câu nào hồ sơ hoặc lời anh đã trả lời thì không hỏi lại. Ch
 | 5. Kiểm tra | `hp-du-toan-kiem-tra` | Bảng sai lệch, danh sách anh quyết |
 | **DỪNG 2** | — | Trình dự toán có giá. Anh duyệt mới gửi đi |
 
-Việc ngoài nhà phố xây mới: vẫn đi theo trình tự này, bước 2 đọc thêm skill TDT tương ứng. Cả ba **chưa chạy thử** với anh, phải nói rõ khi dùng.
+Việc ngoài nhà phố xây mới: vẫn đi theo trình tự này, bước 2 đọc thêm skill TDT tương ứng. Cả ba **chưa chạy thử** với anh, phải nói rõ khi dùng. Lưu ý riêng ở mục 7.
 
 | Loại việc | Skill TDT |
 |---|---|
@@ -86,3 +96,22 @@ Kiểm máy: `py -X utf8 "<GỐC>\1-Claude\cai-dat\kiem_bo.py"`.
 
 Theo thứ tự: tổng khối lượng từng nhóm → việc cần anh quyết (kèm ảnh hưởng bằng số) → chỗ tạm tính → chỗ chưa làm được.
 Phép kiểm nào chưa chạy thì nói chưa chạy. Không viết "đã khớp" nếu không kèm hai con số đem so.
+
+## 7. Bản vẽ đổi, và việc ngoài nhà xây mới
+
+**Bản vẽ đổi giữa chừng:** so bản mới với bản cũ ở bốn điểm lớn: số tầng, diện tích, số móng hoặc cọc, loại móng; rồi liệt kê các tờ có thay đổi.
+Ước ảnh hưởng tới tổng và trình anh. Đổi nhiều (ngưỡng do anh đặt cho từng dự án) thì đề nghị bóc lại; đổi ít thì chỉ sửa phần đổi và nhóm ăn theo
+(bảng ở mục 3 của `hp-du-toan-kiem-tra`). Không có thay đổi nào được bỏ qua im lặng.
+
+**Cải tạo:**
+1. Không có thuyết minh thì lập danh sách công việc theo từng phòng, gửi anh xác nhận **trước** khi bóc.
+2. Chồng mặt bằng hiện trạng lên mặt bằng mới, khớp theo cột. Tường lệch vị trí thì hỏi có phải phá xây lại không, đừng coi ngay là sai số vẽ.
+3. Xếp mọi thứ vào bốn nhóm: giữ lại · tháo dỡ · làm mới · chưa rõ (đưa vào câu hỏi).
+4. Soát theo chuỗi: bảo vệ phần giữ lại, phá và tháo, chở xà bần đi, gia cố chỗ nối cũ–mới, xây lắp mới, trả lại hiện trạng xung quanh, vệ sinh bàn giao.
+5. Hay sót: bít tường ở ô cửa bỏ và phần tường phía trên ô cửa, khoan cấy thép, chống đỡ tạm, trát vá, tháo và lắp lại thiết bị tận dụng.
+
+**Hạ tầng ngoài nhà:** hỏi ranh giới đầu tư trước. Bóc theo tuyến: mặt bằng cho vị trí, trắc dọc cho cao độ, trắc ngang cho bề rộng từng lớp.
+Cống ghi chiều dài tim hố ga đến tim hố ga thì trừ nửa lòng hố ga ở mỗi đầu.
+
+**Thép hình:** đếm khung thật trên mặt bằng, không đếm theo số tên khung. Kèo dốc lấy chiều dài nghiêng.
+Hỏi đơn giá lợp tôn đã gồm xà gồ chưa trước khi bóc xà gồ thành dòng riêng.

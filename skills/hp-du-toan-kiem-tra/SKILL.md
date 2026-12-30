@@ -11,10 +11,13 @@ description: Kiểm tra, thẩm tra một bản bóc khối lượng hoặc dự
 
 - **Tính từ bản vẽ trước, mở số của người ta sau.** Đọc dự toán trước rồi mới xem bản vẽ thì rất dễ gật theo.
 - Kiểm bài do chính mình bóc: đổi cách tính (diện tích thay cho cộng chiều dài, lưới ô, thể tích bao trừ rỗng). Chạy lại cùng công thức không phải là kiểm.
-- ✓ nghĩa là "không thấy bất thường", không phải "đúng".
+- Script báo ✓ chỉ cho biết nó chưa bắt được lỗi; số vẫn phải đối chiếu bản vẽ.
 - Lệch thì tìm ra nguyên nhân ở bản vẽ. Phép kiểm cũng có thể sai, nên soát cả hai bên trước khi sửa.
 
-Dự toán của người khác: hỏi anh kiểm **nhanh** (nhóm 80% tiền + thiếu việc) hay **chi tiết** (bóc lại hết).
+Dự toán của người khác: hỏi anh **kiểm mẫu** (nhóm 80% tiền + thiếu việc) hay **kiểm hết** (bóc lại toàn bộ).
+Kiểm mẫu chỉ soi được dòng đang có, không thấy dòng bị sót. Báo cáo phải ghi đã kiểm theo kiểu nào.
+
+Tổng khớp không phải bằng chứng đúng: một chỗ thừa có thể bù một chỗ thiếu. So từng cấu kiện, từng tầng.
 
 ## 2. Trình tự
 
@@ -30,7 +33,7 @@ $env:PYTHONDONTWRITEBYTECODE='1'; py -X utf8 "<GỐC>\.claude\skills\tdt-kiem-tr
 4. **Giao nhau:** soát theo bảng mục 3 của `hp-du-toan-phan-tho`.
 5. **Số lỗ mở:** ô thang, giếng trời, hộp gen: nhìn dấu X từng tầng, đừng chép từ tầng khác.
 6. **Câu chữ trên bản vẽ ↔ dòng dự toán:** ghi chú nào không có dòng tương ứng thì liệt kê.
-7. **Đơn vị, đơn giá:** kg với tấn, md với m²; giá 0; giá lệch hẳn báo giá anh có.
+7. **Đơn vị, đơn giá:** kg với tấn, md với m²; giá 0; giá lệch hẳn báo giá anh có. Lọc kích thước vô lý để bắt lỗi gõ thiếu dấu phẩy (cửa rộng 1,4 gõ thành 14).
 8. **Suất:** kg thép/m³, m³/m² sàn, tiền/m². Chỉ là đèn báo. Nhà có hầm, đất nhỏ thì tách phần ngầm ra trước khi so.
 9. **Tự soát báo cáo:** phép kiểm nào chưa làm thì ghi chưa làm.
 
@@ -46,10 +49,26 @@ Tra thêm khi cần: hai người bóc hai bản thì đọc `tdt-kiem-va-giao`;
 
 Dự toán của người khác: không sửa file của họ, chỉ lập bảng sai lệch.
 
+**Cột nguyên nhân** ghi một trong bốn nhóm: thiếu hoặc thừa cấu kiện · khác quy ước tính · đọc sai nguồn (nhầm tờ, nhầm số) · khác giả định.
+Khác quy ước thì đưa hai bên về cùng một cách rồi mới so, chưa kết luận bên nào sai.
+
+**Sửa một nhóm thì soát nhóm ăn theo:**
+
+| Sửa | Soát lại |
+|---|---|
+| Tường | Trát, bả sơn, ốp, len chân tường |
+| Cửa | Tường, lanh tô, trát má cửa |
+| Cột, dầm, sàn | Ván khuôn, thép, tường (cao, dài), trát trần dầm cột |
+| Móng, giằng | Đào, lót, lấp, ván khuôn, thép |
+
 ## 4. Kết quả
 
 Bảng: hạng mục | số trong dự toán | số tính lại | chênh | % | nguyên nhân, tờ bản vẽ | ảnh hưởng tiền | đề xuất.
 Dưới bảng ghi: đã dò bao nhiêu dòng, chiếm bao nhiêu % tiền, phần nào chưa kiểm.
 
-Ba tầng kiểm nên có trước khi gửi đi: Claude tự tính lại → một phiên khác (chưa thấy số) tính lại → anh soát tay các dòng lớn nhất.
-Lỗi tìm được mà có thể lặp lại thì đề nghị anh cho ghi thêm vào skill tương ứng.
+Ba tầng kiểm nên có trước khi gửi đi: Claude tự tính lại → một phiên khác tính lại → anh soát tay các dòng lớn nhất và mọi dòng T.
+
+Lượt hai làm như sau: mở phiên mới, nên dùng model khác; chỉ đưa bản vẽ và quy ước tính, không đưa số cũ; bóc lại toàn bộ phạm vi, ghi file riêng;
+lưu xong file đó mới mở số cũ ra so. Chưa làm lượt này thì ghi "chưa kiểm độc lập".
+
+Lỗi có thể lặp lại: sửa số xong thì tìm nguyên nhân, rà chỗ khác có cùng lỗi, viết bài học thành một luật ngắn (sai gì, vì sao, lần sau làm thế nào) trình anh. Anh duyệt mới ghi vào skill.

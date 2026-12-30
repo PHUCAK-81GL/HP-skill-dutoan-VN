@@ -63,14 +63,15 @@ xem dấu X đúng tầng đó.
 
 - Sâu đào = cốt mặt đất tự nhiên − cốt đáy móng + dày lót. Không lấy cốt ±0,000 thay mặt đất tự nhiên.
 - Form TDT không có dòng đào, lót: điền cột `Sâu đào`, bước nạp tự tính. Khi chỉ trình khối lượng (chưa nạp) thì tính đào, lót,
-  lấp ở bảng tổng hợp và ghi rõ phần mở rộng, hệ số mái dốc đã dùng. Hai số này do biện pháp thi công quyết định: hỏi anh, trong lúc chờ ghi T.
+  lấp ở bảng tổng hợp và ghi rõ phần mở rộng, hệ số mái dốc đã dùng. Hai số này do biện pháp thi công quyết định: hỏi anh, trong lúc chờ ghi T. Cấp đất không có trên hồ sơ cũng hỏi.
 - Móng vát: tách bản đáy và phần vát. V vát = h/6 × (S đáy + 4 × S giữa + S đỉnh). Chỉ dòng bản đáy mang Sâu đào.
 
 ## 5. Ván khuôn, thép
 
 - Ván khuôn: chỉ tính mặt bê tông tiếp xúc khuôn. Móng: mặt bên. Giằng trên nền/tường: hai bên. Dầm: hai bên + đáy, trừ dày sàn
   ở bên có sàn. Sàn: đáy, trừ bề rộng dầm. Mặt trên và mặt tựa đất không có ván khuôn. Mặt vát móng: hỏi anh, ghi rõ đã tính hay chưa.
-- Thép: có bảng thống kê thì cộng lại bảng rồi mới dùng. Không có bảng mà có cấu tạo thì tính từng số hiệu:
+- Thép: có bảng thống kê thì nhân lại từng dòng (số thanh × dài × trọng lượng 1 m), cộng lại tổng rồi mới dùng. Tổng trên tờ có thể sót dòng, gõ sai,
+  hoặc đã cộng sẵn hao hụt (thường gặp 5%): lệch đều một tỷ lệ thì hỏi, và không cộng hao hụt lần nữa ở đơn giá. Không có bảng mà có cấu tạo thì tính từng số hiệu:
   số thanh × chiều dài cắt × trọng lượng 1 m (`d²/162`, d tính bằng mm). Nêu rõ lớp bảo vệ, neo, nối, móc đã dùng; bản vẽ không ghi thì là T.
 - Số thép trình anh là số tính từ cấu tạo, KHÔNG nhân thêm. Bộ TDT có hệ số riêng khi quy ra hàm lượng;
   muốn dùng hệ số đó thì hỏi anh và ghi thành một dòng riêng.
@@ -84,11 +85,13 @@ xem dấu X đúng tầng đó.
 2. Tính lại bê tông từng nhóm bằng cách thứ hai: từ bản vẽ, không từ file vừa bóc (dầm, sàn: tô lưới ô trên mặt bằng). Xem `hp-du-toan-kiem-tra`.
 3. So chiều dài, số lượng với nhãn ghi trên bản vẽ (L=…m, SL …). Lệch thì tìm ra lý do.
 4. Suất kg thép/m³, m³ bê tông/m² sàn chỉ để phát hiện bất thường, không dùng để sửa số cho đẹp.
+5. Cấu kiện bỏ khỏi một file vì "tính ở file khác" thì mở file kia chỉ ra đúng dòng nhận nó. Không thấy là đang sót.
 
 ## 7. Trình anh
 
 Một file tổng hợp Excel: hạng mục | đơn vị | khối lượng (công thức) | diễn giải | nguồn tờ | trạng thái; kèm sheet "Cần kiểm".
 Tạo bằng openpyxl thì phải cho LibreOffice mở và lưu lại, nếu không ô công thức hiện trống khi xem nhanh.
-Nên kèm bản vẽ tô màu cấu kiện đã bóc để anh nhìn ra chỗ sót.
+**Bắt buộc kèm bản tô đánh dấu** (ảnh hoặc PDF, không sửa file gốc): mỗi loại cấu kiện một màu, đánh số từng cái khớp với dòng trong Excel, có chú giải màu.
+Liệt kê vùng, cấu kiện có trên hình mà chưa tô và lý do. Chưa làm được bản tô thì nói rõ, không trình như đã đủ.
 Có vẽ mà thiếu quy cách (lanh tô, tam cấp…) thì không tính, ghi "CHƯA TÍNH" ở sheet Cần kiểm.
 Anh có yêu cầu hoàn thiện, điện nước thì làm tiếp `hp-du-toan-hoan-thien-dien-nuoc` rồi trình chung; không thì DỪNG chờ duyệt (DỪNG 1).

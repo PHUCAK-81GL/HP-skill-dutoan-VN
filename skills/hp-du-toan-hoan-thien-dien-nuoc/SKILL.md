@@ -28,8 +28,8 @@ Bóc theo **tầng rồi phòng**. Phòng có tờ chi tiết (WC, thang, mặt 
 | Len chân tường | Chu vi − cửa, bỏ chỗ đã ốp | Đơn vị md hay m²: theo dòng của khung dự toán |
 | Chống thấm | WC, ban công, sân thượng, mái, sê nô + chân tường 0,3 m; hầm: đáy + vách | Chiều cao vén chân tường khác thì theo bản vẽ |
 | Tạo dốc | Diện tích có ghi độ dốc | Bản vẽ không ghi dày thì hỏi |
-| Cửa | Đếm trên mặt bằng, đối chiếu bảng cửa | Không có bảng cửa: chiều cao là **T**, hỏi |
-| Lan can | m² hoặc md theo khung dự toán | |
+| Cửa | Đếm trên mặt bằng, đối chiếu bảng tổng với tờ chi tiết từng cửa (kích thước, số lượng, m²). Chênh diện tích hoặc khác số bộ thì truy nguyên nhân | Không có bảng cửa: chiều cao là **T**, hỏi |
+| Lan can, vách kính | m² hoặc md theo khung dự toán. Đo theo MỘT nét (tim hoặc mép ngoài), ghi nét nào | Vẽ hai nét song song, cộng cả hai thành gấp đôi |
 
 Mỗi dòng ghi tờ, phòng, phần trừ bằng công thức đủ số hạng.
 

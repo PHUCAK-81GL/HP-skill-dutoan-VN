@@ -50,6 +50,14 @@ Chạy lại `chay_nap.py` không có `--chi-nap`: script chép file đơn giá 
 3. Mã có khối lượng mà **chưa có giá**, và dòng file mẫu ghi "Nghi sai", "Kiểm lại".
 4. Báo giá nhà cung cấp anh đang có (đá, cửa, thang máy, điều hòa…).
 
+Mỗi giá trong bảng trình phải rõ:
+
+- **Nguồn:** tối thiểu hai nguồn cho vật tư chính và mã nhiều tiền, ghi tên nguồn và ngày. Chỉ có một nguồn thì ghi "một nguồn" để anh quyết.
+- **Loại giá:** giá mua thật hay giá niêm yết; đã gồm vận chuyển, thuế chưa. Ưu tiên giá mua thật.
+- **Gồm những gì:** chỉ nhân công, hay đã gồm vật tư. Hay nhầm ở ván khuôn, ốp lát, lợp mái: giá gộp mà cộng thêm vật tư là tính hai lần.
+- **Biện pháp:** giá đào thủ công chỉ dùng cho móng đơn nhỏ hoặc chỗ máy không vào được; còn lại hỏi anh giá đào máy.
+- **Thiết bị tận dụng** (cải tạo): không tính tiền mua mới, nhưng vẫn có dòng tháo, bảo quản, lắp lại.
+
 Giá trong bộ TDT là **giá mẫu**. Anh sửa ở ô nền vàng của file đơn giá trong thư mục công trình. Không bịa giá, không lấy giá trên mạng thay giá chưa duyệt.
 Chỉ khi anh nói rõ là chạy thử thì mới áp giá mẫu, bằng `--chay-thu`; khi đó ghi "giá mẫu" cạnh mọi con số tiền.
 
@@ -70,6 +78,7 @@ Trước khi gửi khách: đọc `<GỐC>\BAN-QUYEN.txt`, giữ nguyên dấu T
 ## 6. Xuất sang phần mềm định mức nhà nước
 
 `xuat_nn.py`, `phieu_g8.py` trong bộ TDT ra file mẫu cho G8, Eta, F1, GXD. Mã định mức và giá do phần mềm và anh quyết.
+File xuất phải giữ đủ diễn giải từng dòng (số lượng, dài, rộng, cao, phần trừ), không chỉ số tổng. Nhập xong so số dòng và khối lượng từng mã với file Excel.
 Mã, thông tư, định mức trong bộ TDT: ghi "cần kiểm tra hiệu lực". Phần xuất này **chưa chạy thử** trên công trình nào của anh.
 
 Xong thì sang `hp-du-toan-kiem-tra`.
