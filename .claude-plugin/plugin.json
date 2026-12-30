@@ -1,0 +1,10 @@
+{
+  "name": "hp-skill-dutoan-vn",
+  "version": "1.0.0",
+  "description": "Bộ skill tiếng Việt điều phối bóc tách khối lượng và lập dự toán nhà phố, nhà ở. Cần có bộ DUTOAN-TDT được cấp riêng.",
+  "author": { "name": "PHUCAK-81GL" },
+  "homepage": "https://github.com/PHUCAK-81GL/HP-skill-dutoan-VN",
+  "repository": "https://github.com/PHUCAK-81GL/HP-skill-dutoan-VN",
+  "license": "MIT",
+  "keywords": ["du-toan", "boc-khoi-luong", "xay-dung", "vietnam"]
+}

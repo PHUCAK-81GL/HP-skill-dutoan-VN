@@ -1,0 +1,12 @@
+{
+  "name": "hp-skill-dutoan-vn",
+  "owner": { "name": "PHUCAK-81GL" },
+  "plugins": [
+    {
+      "name": "hp-skill-dutoan-vn",
+      "source": "./",
+      "description": "Bộ skill tiếng Việt bóc tách khối lượng, lập và kiểm tra dự toán.",
+      "version": "1.0.0"
+    }
+  ]
+}
